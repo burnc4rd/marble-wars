@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marble Wars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Marble Wars</h1>
+            <div class="turn-indicator" id="turn-indicator">Black's Turn</div>
+        </header>
+        
+        <main>
+            <div class="scores">
+                <div class="score-card black-score">
+                    <h2>Black</h2>
+                    <p id="score-black">14</p>
+                </div>
+                <div class="score-card white-score">
+                    <h2>White</h2>
+                    <p id="score-white">14</p>
+                </div>
+            </div>
+
+            <div class="board-container">
+                <svg id="game-board" viewBox="-500 -500 1000 1000">
+                    <g id="grid"></g>
+                    <g id="marbles"></g>
+                </svg>
+            </div>
+            
+            <div class="controls">
+                <button id="btn-reset">Reset Game</button>
+            </div>
+        </main>
+        
+        <div id="game-over-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="winner-text">Black Wins!</h2>
+                <button id="btn-play-again">Play Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
